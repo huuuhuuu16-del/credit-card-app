@@ -1,11 +1,11 @@
 {
  "program": {
-  "version": "3.11.0"
+  "version": "3.15.3"
  },
  "app": {
-  "code": 11,
-  "name": "2.0",
-  "url": "https://raw.githubusercontent.com/huuuhuuu16-del/credit-card-app/main/CreditCard-2.0.apk",
-  "sha256": "fbb9919cf036c9de100aa88ff0999cf1d6e968dbaaea0d2727f66bb46dbb618f"
+  "code": 12,
+  "name": "2.1",
+  "url": "https://raw.githubusercontent.com/huuuhuuu16-del/credit-card-app/main/CreditCard-2.1.apk",
+  "sha256": "175a2e01c471eecf067245ec9336d97b7f493245b0f863774d7611afa8018184"
  }
 }
